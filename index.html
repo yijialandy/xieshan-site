@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>广州写山家居 · 木质包装与展示制品 | Guangzhou Xieshan Home</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--wood:#3d2b1f;--wood2:#6b4f3a;--gold:#b8912f;--gold2:#d8b458;
+--bg:#faf8f4;--card:#fff;--ink:#2a2320;--ink2:#6a5f56;--line:#e6ded2;
+--dark:#0d0b09;--dark2:#161310;--darkgold:#c9a227;
+}
+body{font-family:"PingFang SC","Microsoft YaHei","WenQuanYi Micro Hei",Helvetica,Arial,sans-serif;
+background:var(--bg);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* ===== 顶部导航 ===== */
+header{position:sticky;top:0;z-index:99;background:rgba(250,248,244,.96);
+backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-size:20px;font-weight:800;letter-spacing:2px;color:var(--wood)}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{padding:8px 12px;font-size:14px;color:var(--ink2);border-radius:6px;transition:.2s}
+nav a:hover{color:var(--wood);background:rgba(184,145,47,.09)}
+.lang{margin-left:8px;padding:5px 12px;font-size:12px;font-weight:700;
+border:1px solid var(--gold);color:var(--gold);border-radius:20px;cursor:pointer;background:none}
+.langbtn{display:flex;align-items:center}
+
+/* ===== 通用板块 ===== */
+section{padding:76px 0}
+section:nth-child(even){background:#fff}
+.tag{font-size:12px;letter-spacing:3px;color:var(--gold);font-weight:700;text-transform:uppercase}
+h2{font-size:32px;letter-spacing:1px;margin:8px 0 10px;color:var(--wood);font-weight:800}
+h2 em{font-style:normal;color:var(--gold)}
+.sub{color:var(--ink2);font-size:15px;max-width:760px;margin-bottom:38px}
+.num{display:inline-flex;align-items:center;justify-content:center;
+width:34px;height:34px;border-radius:8px;background:var(--wood);color:var(--gold2);
+font-size:13px;font-weight:800;margin-right:10px;vertical-align:middle}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;transition:.25s}
+.card:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 10px 26px rgba(61,43,31,.09)}
+.card h3{font-size:17px;margin-bottom:8px;color:var(--wood)}
+.card p{font-size:14px;color:var(--ink2)}
+.thumb{height:130px;border-radius:8px;margin-bottom:14px;
+background:linear-gradient(135deg,#3d2b1f,#6b4f3a);display:flex;align-items:center;
+justify-content:center;color:var(--gold2);font-size:12px;letter-spacing:2px}
+.thumb.t2{background:linear-gradient(135deg,#2c2620,#4a3c2c)}
+.thumb.t3{background:linear-gradient(135deg,#4a3728,#8a6a3c)}
+.kv{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.kv b{color:var(--wood)}
+.pill{display:inline-block;padding:4px 11px;margin:3px 4px 3px 0;font-size:12px;
+background:rgba(184,145,47,.1);color:#8a6a15;border-radius:14px;border:1px solid rgba(184,145,47,.25)}
+
+/* ===== 首屏 ===== */
+.hero{background:linear-gradient(120deg,#1a1512 0%,#3d2b1f 55%,#5c4228 100%);color:#fff;padding:0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-90px;top:-90px;width:420px;height:420px;
+border:1px solid rgba(217,180,88,.22);border-radius:50%}
+.hero::before{content:"";position:absolute;right:20px;bottom:-140px;width:300px;height:300px;
+border:1px solid rgba(217,180,88,.15);border-radius:50%}
+.heroIn{padding:92px 0 82px;position:relative;z-index:2}
+.hero .tag{color:var(--gold2)}
+.hero h1{font-size:46px;line-height:1.2;font-weight:800;letter-spacing:1px;margin:12px 0 16px}
+.hero h1 i{font-style:normal;color:var(--gold2)}
+.hero p{font-size:16px;color:#d9cfc0;max-width:640px;margin-bottom:30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:12px 26px;border-radius:6px;font-size:14px;font-weight:700;cursor:pointer;border:none;transition:.2s}
+.btn1{background:var(--gold);color:#191510}
+.btn1:hover{background:var(--gold2)}
+.btn2{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn2:hover{border-color:var(--gold2);color:var(--gold2)}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:52px;
+padding-top:28px;border-top:1px solid rgba(255,255,255,.13)}
+.stat b{display:block;font-size:25px;color:var(--gold2);font-weight:800}
+.stat span{font-size:12px;color:#c4b8a6}
+
+/* ===== 画册模式（暗金） ===== */
+.album{background:var(--dark);color:#e8e2d6}
+.album .sub{color:#a89c88}
+.album h2{color:#f0e9da}
+.album .card{background:var(--dark2);border-color:#2a2520}
+.album .card h3{color:var(--darkgold)}
+.album .card p{color:#a89c88}
+.album .kv{border-color:#2a2520;color:#c8bda8}
+.album .kv b{color:var(--darkgold)}
+.albar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:30px}
+.ab{padding:7px 15px;font-size:13px;border:1px solid #3a332b;background:transparent;
+color:#a89c88;border-radius:5px;cursor:pointer;transition:.2s}
+.ab.on{background:var(--darkgold);color:#12100d;border-color:var(--darkgold)}
+.album.light{background:#faf8f4;color:var(--ink)}
+.album.light h2{color:var(--wood)}
+.album.light .sub{color:var(--ink2)}
+.album.light .card{background:#fff;border-color:var(--line)}
+.album.light .kv{border-color:var(--line)}
+.album.light .ab{color:var(--ink2);border-color:var(--line)}
+.album.light .ab.on{background:var(--wood);color:#fff;border-color:var(--wood)}
+.algrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.alcell{background:rgba(255,255,255,.04);border:1px solid #2a2520;border-radius:8px;padding:14px;font-size:13px}
+.album.light .alcell{background:#fff;border-color:var(--line)}
+.alcell b{display:block;color:var(--darkgold);font-size:12px;letter-spacing:2px;margin-bottom:5px}
+.album.light .alcell b{color:var(--gold)}
+
+/* ===== 时间线 ===== */
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:s}
+.step{position:relative;padding:0 14px}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;font-size:22px;
+font-weight:800;color:var(--gold);margin-bottom:8px}
+.step::after{content:"";position:absolute;left:0;top:34px;width:100%;height:1px;background:var(--line)}
+.step:last-child::after{display:none}
+.step h4{font-size:15px;color:var(--wood);margin-bottom:5px}
+.step p{font-size:13px;color:var(--ink2)}
+
+/* ===== 表单 ===== */
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+input,textarea,select{width:100%;padding:11px 13px;border:1px solid var(--line);
+border-radius:6px;font-size:14px;font-family:inherit;background:#fff;color:var(--ink)}
+input:focus,textarea:focus{outline:none;border-color:var(--gold)}
+textarea{min-height:96px;resize:vertical}
+label{font-size:13px;color:var(--ink2);display:block;margin-bottom:5px}
+.fld{margin-bottom:14px}
+.tip{font-size:12px;color:#a08d55;background:rgba(184,145,47,.08);
+border-left:3px solid var(--gold);padding:10px 12px;border-radius:0 5px 5px 0;margin-top:12px}
+
+/* ===== 页脚 ===== */
+footer{background:#191510;color:#a89c88;padding:48px 0 26px;font-size:13px}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;padding-bottom:30px;
+border-bottom:1px solid #2a2520}
+.ft h5{color:var(--gold2);font-size:14px;letter-spacing:2px;margin-bottom:12px}
+.ft a{display:block;padding:4px 0;color:#a89c88}
+.ft a:hover{color:var(--gold2)}
+.copy{padding-top:20px;font-size:12px;color:#6f6557;text-align:center}
+
+/* ===== 悬浮目录 ===== */
+.toc{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:98;
+background:rgba(13,11,9,.93);border:1px solid #2a2520;border-right:none;
+border-radius:8px 0 0 8px;padding:12px 10px;width:132px;transition:.28s}
+.toc.hide{transform:translateY(-50%);margin-right:-132px}
+.toc h6{font-size:11px;letter-spacing:3px;color:var(--darkgold);text-align:center;margin-bottom:8px}
+.toc a{display:block;font-size:11.5px;color:#a89c88;padding:5px 7px;border-radius:4px;
+border-left:2px solid transparent;transition:.18s}
+.toc a:hover{color:#e8e2d6;background:rgba(255,255,255,.05)}
+.toc a.on{color:var(--darkgold);border-left-color:var(--darkgold);background:rgba(201,162,39,.1)}
+.tocbtn{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:97;
+background:var(--wood);color:var(--gold2);border:none;padding:12px 6px;font-size:11px;
+writing-mode:vertical-rl;letter-spacing:2px;cursor:pointer;border-radius:6px 0 0 6px}
+@media(max-width:1080px){.toc,.tocbtn{display:none}}
+@media(max-width:900px){
+.hero h1{font-size:32px}.g3,.g4,.algrid{grid-template-columns:1fr 1fr}
+.stats{grid-template-columns:repeat(2,1fr)}.flow{grid-template-columns:1fr 1fr}
+.step::after{display:none}.ft{grid-template-columns:1fr}
+form .row{grid-template-columns:1fr}section{padding:52px 0}
+}
+@media print{
+.toc,.tocbtn,header,.btns{display:none!important}
+.album{background:#fff!important;color:#222!important}
+.album .card{background:#fff!important;border-color:#ddd!important}
+.album .card h3,.album h2{color:#3d2b1f!important}
+.album .card p,.album .kv{color:#555!important}
+section{padding:26px 0;page-break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <div class="logo">写山<span>·</span>XIESHAN</div>
+    <nav>
+      <a href="#s1">首屏</a>
+      <a href="#s2">客户与市场</a>
+      <a href="#s3">定制开发</a>
+      <a href="#s4">能力工艺</a>
+      <a href="#s5">产品矩阵</a>
+      <a href="#s6">品质合规</a>
+      <a href="#s7">工厂实力</a>
+      <a href="#s8">画册</a>
+      <a href="#s9">联系</a>
+      <button class="lang" onclick="toggleLang()">EN</button>
+    </nav>
+  </div>
+</header>
+
+<!-- 01 品牌首屏 -->
+<section class="hero" id="s1">
+  <div class="wrap heroIn">
+    <div class="tag">ONE PIECE, FULLY IN-HOUSE</div>
+    <h1>一木一器<br><i>自主而成</i></h1>
+    <p>广州写山家居 · 木质包装与展示制品制造商。从选材、开料、CNC 到喷涂、组装、质检，8 道工序全部自有车间完成，不外包。为茶叶礼盒、珠宝收纳、酒店展示与文化礼品提供 OEM / ODM 定制。</p>
+    <div class="btns">
+      <button class="btn btn1" onclick="go('s9')">发起项目询盘</button>
+      <button class="btn btn2" onclick="go('s5')">查看产品矩阵</button>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>100</b><span>起订量 MOQ（件）</span></div>
+      <div class="stat"><b>8</b><span>自有工序（不外包）</span></div>
+      <div class="stat"><b>10+</b><span>CNC / 数控设备</span></div>
+      <div class="stat"><b>7-15</b><span>打样周期（天）</span></div>
+      <div class="stat"><b>1</b><span>询盘回复（工作日内）</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 客户画像与市场 -->
+<section id="s2">
+  <div class="wrap">
+    <span class="num">02</span><span class="tag">CUSTOMER &amp; MARKET</span>
+    <h2>服务客群与<em>目标市场</em></h2>
+    <p class="sub">客群与出口市场本是一体：不同客户类型对应不同市场区域与采购诉求，我们把两者合在一个板块里说清，不重复展开。</p>
+    <div class="grid g3">
+      <div class="card"><div class="thumb">HOSPITALITY</div>
+        <h3>酒店与民宿</h3>
+        <p>客房木器、吧台收纳、前台与客房展示陈列，支持项目制小批量与补单。</p>
+        <div style="margin-top:10px"><span class="pill">中东</span><span class="pill">欧洲</span></div></div>
+      <div class="card"><div class="thumb t2">RETAIL</div>
+        <h3>精品店与买手店</h3>
+        <p>柜台与陈列道具、差异化展示结构，支持低起订量的新品测试。</p>
+        <div style="margin-top:10px"><span class="pill">北美</span><span class="pill">澳洲</span></div></div>
+      <div class="card"><div class="thumb t3">LUXURY</div>
+        <h3>奢侈品牌与礼品</h3>
+        <p>高端木质礼盒与礼品呈现，强化品牌辨识度与开箱体验。</p>
+        <div style="margin-top:10px"><span class="pill">欧洲</span><span class="pill">北美</span></div></div>
+      <div class="card"><h3>茶叶与食品礼盒</h3>
+        <p>天地盖、翻盖、抽屉式结构，适配茶叶、滋补品、酒类包装。</p>
+        <div style="margin-top:10px"><span class="pill">国内</span><span class="pill">东南亚</span></div></div>
+      <div class="card"><h3>珠宝与腕表收纳</h3>
+        <p>绒布内衬、分区托盘、铰链与磁吸五金，注重手感与细节精度。</p>
+        <div style="margin-top:10px"><span class="pill">欧洲</span><span class="pill">北美</span></div></div>
+      <div class="card"><h3>设计师与品牌补单</h3>
+        <p>从草图、CAD 评审到结构可行性验证；稳定的复购生产体系。</p>
+        <div style="margin-top:10px"><span class="pill">全球</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 定制开发支持 -->
+<section id="s3">
+  <div class="wrap">
+    <span class="num">03</span><span class="tag">DEVELOPMENT SUPPORT</span>
+    <h2>从草图到样品，<em>更快更清楚</em></h2>
+    <p class="sub">自定义 OEM / ODM 项目可以从一张图纸、粗略参考图或清晰的概念图开始。投产前先把结构、尺寸、材料与打样路径评审清楚。</p>
+    <div class="grid g3">
+      <div class="card"><h3>草图 / 图纸评审</h3><p>先核对结构、尺寸与接合逻辑，判断可制造性，避免后期返工。</p></div>
+      <div class="card"><h3>材料方向</h3><p>木种、表面处理与五金件，对齐目标市场的定位与成本区间。</p></div>
+      <div class="card"><h3>打样路径</h3><p>明确打样、修改与排产的下一步节点，说明每个环节周期。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 核心能力与工艺 -->
+<section id="s4">
+  <div class="wrap">
+    <span class="num">04</span><span class="tag">CAPABILITIES</span>
+    <h2>核心能力与<em>工艺工序</em></h2>
+    <p class="sub">能力与工序不再各说一遍：这里把「我们有什么能力」和「怎么做出来」合成一条链，从评审到出货五个环节。</p>
+    <div class="flow">
+      <div class="step"><h4>结构评审</h4><p>图纸拆解、尺寸复核、接合方式确认</p></div>
+      <div class="step"><h4>选材开料</h4><p>木种选定、板材下料、含水率控制</p></div>
+      <div class="step"><h4>CNC 成型</h4><p>数控开料、镂铣、钻孔、造型加工</p></div>
+      <div class="step"><h4>打磨涂装</h4><p>多道打磨、喷涂或木蜡油、色泽统一</p></div>
+      <div class="step"><h4>组装质检</h4><p>装配、五金安装、成品检验与包装</p></div>
+    </div>
+    <div class="grid g4" style="margin-top:34px">
+      <div class="card"><h3>工匠协作</h3><p>木工、涂装与手工环节在同一车间协调，减少转运损耗。</p></div>
+      <div class="card"><h3>材料选择</h3><p>提供真实板材与样块，用实物支撑开发决策。</p></div>
+      <div class="card"><h3>品牌包装</h3><p>结构、呈现与外包装统一设计，交付即可上架。</p></div>
+      <div class="card"><h3>多道质检</h3><p>检验嵌在开发路径中，不留在最后一关。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 产品矩阵 -->
+<section id="s5">
+  <div class="wrap">
+    <span class="num">05</span><span class="tag">PRODUCT MATRIX</span>
+    <h2>六类<em>核心产品</em></h2>
+    <p class="sub">全部支持来图来样定制，起订量 100 件起。</p>
+    <div class="grid g3">
+      <div class="card"><div class="thumb">TEA BOX</div><h3>茶叶礼盒</h3><p>天地盖 / 翻盖 / 抽屉式，可加内托、隔层与金属铭牌。</p></div>
+      <div class="card"><div class="thumb t2">JEWELRY</div><h3>珠宝收纳</h3><p>首饰盒、腕表盒、展示托盘，绒布内衬与分区设计。</p></div>
+      <div class="card"><div class="thumb t3">DISPLAY</div><h3>酒店展示</h3><p>客房收纳、吧台陈列、前台展示架与标识牌。</p></div>
+      <div class="card"><h3>文化礼品</h3><p>文创木器、纪念礼盒、企业定制赠品。</p></div>
+      <div class="card"><h3>装饰工艺</h3><p>木制摆件、相框、墙面装饰与空间陈设。</p></div>
+      <div class="card"><h3>定制木制品</h3><p>按图纸开发的异形结构、组合件与配套五金。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 品质与合规 -->
+<section id="s6">
+  <div class="wrap">
+    <span class="num">06</span><span class="tag">QUALITY &amp; COMPLIANCE</span>
+    <h2>品质检验与<em>文件核验</em></h2>
+    <p class="sub">验厂流程与合规文件合为一块：三道检验管住过程，四类文件管住出口。</p>
+    <div class="grid g3">
+      <div class="card"><h3>来料检验 IQC</h3><p>板材等级、含水率、外观缺陷抽检，不合格不进车间。</p></div>
+      <div class="card"><h3>制程检验 IPQC</h3><p>开料尺寸、成型精度、色泽一致性的巡检验收。</p></div>
+      <div class="card"><h3>出货检验 OQC</h3><p>成品外观、功能、五金、包装与装箱清单全检或抽检。</p></div>
+    </div>
+    <div class="grid g4" style="margin-top:20px">
+      <div class="card"><h3>材料证明</h3><p>木种说明、板材等级、胶黏剂与五金材质声明。</p></div>
+      <div class="card"><h3>木材溯源</h3><p>FSC 链条文件（如有），支持客户审厂与报关。</p></div>
+      <div class="card"><h3>VOC / 涂层测试</h3><p>油漆与木蜡油的排放与迁移测试报告。</p></div>
+      <div class="card"><h3>第三方报告</h3><p>SGS / BV / Intertek 等第三方检测与验厂报告。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 工厂实力 -->
+<section id="s7">
+  <div class="wrap">
+    <span class="num">07</span><span class="tag">FACTORY</span>
+    <h2>工厂实力与<em>供应服务</em></h2>
+    <p class="sub">自有车间、不外包，是交期与品质稳定的前提。</p>
+    <div class="grid g2">
+      <div class="card">
+        <h3>基础信息</h3>
+        <div class="kv"><span>成立年份</span><b>2016 年（示例）</b></div>
+        <div class="kv"><span>工厂面积</span><b>约 3,000 ㎡（示例）</b></div>
+        <div class="kv"><span>月产能</span><b>约 20,000 件（示例）</b></div>
+        <div class="kv"><span>设备</span><b>10+ 台 CNC / 数控</b></div>
+        <div class="kv"><span>工序</span><b>8 道全自有</b></div>
+        <div class="kv"><span>起订量</span><b>100 件</b></div>
+        <div class="kv"><span>主要市场</span><b>欧洲 / 北美 / 中东 / 澳洲</b></div>
+        <div class="kv"><span>认证</span><b>FSC · ISO9001 · BSCI（如有）</b></div>
+      </div>
+      <div class="card">
+        <h3>供应服务</h3>
+        <p>支持 OEM / ODM、来图来样、小批量试单与长期补单；提供结构建议、材料替代方案与包装配合。</p>
+        <h3 style="margin-top:18px">合作方式</h3>
+        <p>图纸或实物样品 → 结构与报价评审 → 打样确认 → 排产 → 检验出货。全程一个对接窗口，减少沟通损耗。</p>
+        <h3 style="margin-top:18px">为什么选我们</h3>
+        <p>工序不外包，尺寸与色差可控；打样 7–15 天；询盘 1 个工作日内回复。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 画册模式 -->
+<section class="album" id="s8">
+  <div class="wrap">
+    <span class="num">08</span><span class="tag">CATALOG MODE</span>
+    <h2>画册模式 · 九板块速览</h2>
+    <p class="sub">暗金工艺风，可切浅色，可直接 Ctrl+P 打印或存 PDF（打印时自动转白底省墨）。</p>
+    <div class="albar">
+      <button class="ab on" onclick="album(this,0)">暗金画册</button>
+      <button class="ab" onclick="album(this,1)">浅色模式</button>
+      <button class="ab" onclick="window.print()">打印 / 存 PDF</button>
+      <button class="ab" onclick="go('s1')">↑ 回到首屏</button>
+    </div>
+    <div class="algrid">
+      <div class="alcell"><b>01</b>品牌首屏 · 一木一器 自主而成</div>
+      <div class="alcell"><b>02</b>客户画像与市场（合并）</div>
+      <div class="alcell"><b>03</b>定制开发支持</div>
+      <div class="alcell"><b>04</b>核心能力与工艺（合并）</div>
+      <div class="alcell"><b>05</b>产品矩阵 · 六类产品</div>
+      <div class="alcell"><b>06</b>品质与合规（合并）</div>
+      <div class="alcell"><b>07</b>工厂实力与供应服务</div>
+      <div class="alcell"><b>08</b>画册模式（本页）</div>
+      <div class="alcell"><b>09</b>公司与联系（合并）</div>
+    </div>
+    <div class="grid g3">
+      <div class="card"><h3>客群导向</h3><p>酒店、精品店、奢侈礼品、茶叶礼盒、珠宝收纳、设计师合作，六类客群对应不同市场。</p></div>
+      <div class="card"><h3>开发支持</h3><p>草图评审 → 材料方向 → 打样路径，投产前把结构讲清楚。</p></div>
+      <div class="card"><h3>不外包</h3><p>8 道工序自有车间完成，尺寸与色差可控，交期稳定。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 公司与联系 -->
+<section id="s9">
+  <div class="wrap">
+    <span class="num">09</span><span class="tag">COMPANY &amp; CONTACT</span>
+    <h2>公司与<em>发起项目</em></h2>
+    <p class="sub">填写需求，1 个工作日内回复。以下联系方式为广州示例信息（sample），上线前请替换为真实资料。</p>
+    <div class="grid g2">
+      <div>
+        <div class="card" style="margin-bottom:16px">
+          <h3>广州写山家居有限公司</h3>
+          <div class="kv"><span>地址</span><b>广州市白云区太和镇民营科技园南路 18 号 A 栋 2 层（示例）</b></div>
+          <div class="kv"><span>电话</span><b>020-0000 0000（示例）</b></div>
+          <div class="kv"><span>手机</span><b>138 0000 0000（示例）</b></div>
+          <div class="kv"><span>邮箱</span><b>info@xieshan-home.com（示例）</b></div>
+          <div class="kv"><span>联系人</span><b>陈经理（示例）</b></div>
+          <div class="kv"><span>在线</span><b>1688 旺旺 · 微信 · WhatsApp</b></div>
+          <div class="kv"><span>工作时间</span><b>周一至周六 9:00–18:00（北京时间）</b></div>
+        </div>
+        <div class="card">
+          <h3>发起项目时请提供</h3>
+          <p>① 产品类型与用途　② 尺寸要求　③ 木种与表面处理偏好　④ 数量与目标价　⑤ 交期　⑥ 图纸或参考图（有则更佳）</p>
+        </div>
+      </div>
+      <div class="card">
+        <h3>询盘表单</h3>
+        <form onsubmit="return send(this)">
+          <div class="row">
+            <div class="fld"><label>称呼 *</label><input required placeholder="您的称呼"></div>
+            <div class="fld"><label>公司</label><input placeholder="公司名称"></div>
+          </div>
+          <div class="row">
+            <div class="fld"><label>邮箱 *</label><input required type="email" placeholder="name@company.com"></div>
+            <div class="fld"><label>国家 / 地区</label><input placeholder="如：德国"></div>
+          </div>
+          <div class="fld"><label>产品类型</label>
+            <select><option>茶叶礼盒</option><option>珠宝收纳</option><option>酒店展示</option><option>文化礼品</option><option>装饰工艺</option><option>其他定制木制品</option></select>
+          </div>
+          <div class="fld"><label>需求描述 *</label><textarea required placeholder="尺寸、数量、木种、表面处理、交期等"></textarea></div>
+          <button class="btn btn1" type="submit" style="width:100%">提交询盘</button>
+          <div class="tip">当前为静态演示页，表单不会真的发送。上线后把 send() 换成您的表单接口或 mailto 即可。</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <h5>写山 · XIESHAN HOME</h5>
+        <p>一木一器，自主而成。<br>木质包装与展示制品制造商，OEM / ODM 定制，8 道工序自有车间完成。</p>
+      </div>
+      <div>
+        <h5>页面</h5>
+        <a href="#s2">客户与市场</a>
+        <a href="#s3">定制开发</a>
+        <a href="#s5">产品矩阵</a>
+        <a href="#s6">品质合规</a>
+        <a href="#s8">画册模式</a>
+      </div>
+      <div>
+        <h5>联系（示例）</h5>
+        <a href="#s9">广州市白云区太和镇（示例）</a>
+        <a href="#s9">020-0000 0000</a>
+        <a href="#s9">info@xieshan-home.com</a>
+        <a href="#s9">周一至周六 9:00–18:00</a>
+      </div>
+    </div>
+    <div class="copy">© 2026 广州写山家居有限公司 · 本页为静态演示版本，联系方式为占位示例</div>
+  </div>
+</footer>
+
+<!-- 悬浮目录 -->
+<div class="toc" id="toc">
+  <h6>目 录</h6>
+  <a href="#s1" class="on">01 品牌首屏</a>
+  <a href="#s2">02 客户与市场</a>
+  <a href="#s3">03 定制开发</a>
+  <a href="#s4">04 能力工艺</a>
+  <a href="#s5">05 产品矩阵</a>
+  <a href="#s6">06 品质合规</a>
+  <a href="#s7">07 工厂实力</a>
+  <a href="#s8">08 画册模式</a>
+  <a href="#s9">09 公司联系</a>
+  <a href="#s1">↑ 顶部</a>
+</div>
+<button class="tocbtn" id="tocbtn" onclick="toggleToc()">目录</button>
+
+<script>
+function go(id){document.getElementById(id).scrollIntoView({behavior:'smooth'});}
+function toggleToc(){document.getElementById('toc').classList.toggle('hide');}
+function album(btn,light){
+  var a=document.getElementById('s8');
+  a.classList.toggle('light',light===1);
+  var bs=btn.parentNode.querySelectorAll('.ab');
+  for(var i=0;i<bs.length;i++){if(bs[i]!==btn)bs[i].classList.remove('on');}
+  btn.classList.add('on');
+}
+function send(f){
+  alert('静态演示页：表单未接入后台。\n上线后请把 send() 换成真实接口。');
+  return false;
+}
+function toggleLang(){
+  var on=document.documentElement.lang==='en';
+  document.documentElement.lang=on?'zh-CN':'en';
+  var b=document.querySelector('.lang'); b.textContent=on?'EN':'中文';
+  alert('本文件为单文件静态版（中文）。\n完整英文 9 页请使用中英双语包。');
+}
+/* 滚动高亮目录 */
+var links=document.querySelectorAll('.toc a'),secs=[];
+for(var i=0;i<links.length;i++){
+  var t=document.querySelector(links[i].getAttribute('href'));
+  if(t)secs.push([links[i],t]);
+}
+function onScroll(){
+  var y=window.scrollY+140,cur=null;
+  for(var i=0;i<secs.length;i++){if(secs[i][1].offsetTop<=y)cur=secs[i][0];}
+  for(var i=0;i<links.length;i++)links[i].classList.remove('on');
+  if(cur)cur.classList.add('on');
+}
+var tick=false;
+window.addEventListener('scroll',function(){
+  if(tick)return;tick=true;
+  requestAnimationFrame(function(){onScroll();tick=false;});
+});
+onScroll();
+</script>
+</body>
+</html>
